@@ -12,8 +12,8 @@
 
 ########################################################################
 # Task 2:
-print("My name is Yichen")
-print("I am 13 years old")
+# print("My name is Yichen")
+#print("I am 13 years old")
 print("My school is Hwa Chong Institution")
 print("If i have 2000 dollars I am buying a PS5 and gta 6")
 
