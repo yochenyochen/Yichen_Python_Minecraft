@@ -15,7 +15,7 @@
 print("My name is Yichen")
 print("I am 13 years old")
 print("My school is Hwa Chong Institution")
-print
+print("")
 
 
 ########################################################################
