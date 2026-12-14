@@ -3,7 +3,7 @@
 print("hello world!")
 print("My name is Yichen")
 print("My school is Hwa chong Institution")
-print("My ")
+print("I like Minecraft")
 ########################################################################
 # Task 1:
 
