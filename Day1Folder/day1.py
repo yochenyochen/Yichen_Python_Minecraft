@@ -52,9 +52,9 @@ def eat_dog():
     print("My name is Yichen")
     print("I am 13 years old")
     print("My school is Hwa Chong Institution")
-    print()
+    print("If i have 2000 dollars I am buying a PS5 and gta 6")
 
-
+eat_dog
 ########################################################################
 # Task 7:
 
