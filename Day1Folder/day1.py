@@ -1,9 +1,9 @@
 # Write all your codes for Day 1 here.
 # COMMENT out the previous task before going on to the next task
-#print("hello world!")
-#print("My name is Yichen")
-#print("My school is Hwa chong Institution")
-#print("I like Minecraft")
+# print("hello world!")
+# print("My name is Yichen")
+# print("My school is Hwa chong Institution")
+# print("I like Minecraft")
 ########################################################################
 # Task 1:
 
