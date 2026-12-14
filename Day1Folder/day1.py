@@ -43,7 +43,7 @@ word3 = "is"
 word4 = "dog"
 
 print(word1 + " " + word2 + " " + word3 + " " + word4)
-print("My fravourite food is " + word4)
+print("My fravourite food is " + word4 + ".")
 
 
 ########################################################################
