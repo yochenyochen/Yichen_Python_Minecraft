@@ -42,7 +42,7 @@ word2 = "name"
 word3 = "is"
 word4 = "dog"
 
-print(wor)
+print(word1 + " ")
 
 
 
