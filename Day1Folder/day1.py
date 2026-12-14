@@ -50,7 +50,8 @@
 # Task 6:
 def eat_dog():
     print("My name is Yichen")
-    print()
+    print("I am 13 years old")
+    
 
 
 ########################################################################
