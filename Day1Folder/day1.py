@@ -37,13 +37,13 @@
 
 ########################################################################
 # Task 5:
-word1 = "My"
-word2 = "name" 
-word3 = "is"
-word4 = "dog"
+# word1 = "My"
+# word2 = "name" 
+# word3 = "is"
+# word4 = "dog"
 
-print(word1 + " " + word2 + " " + word3 + " " + word4)
-print("My fravourite food is " + word4 + ".")
+# print(word1 + " " + word2 + " " + word3 + " " + word4)
+# print("My fravourite food is " + word4 + ".")
 
 
 ########################################################################
