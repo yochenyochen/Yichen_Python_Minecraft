@@ -20,11 +20,11 @@
 
 ########################################################################
 # Task 3:
-animal1 = "Tiger"
-animal2 = "Monkey"
-animal3 = "Lion" 
+# animal1 = "Tiger"
+# animal2 = "Monkey"
+# animal3 = "Lion" 
 
-print(animal1, animal2, animal3)
+# print(animal1, animal2, animal3)
 
 ########################################################################
 # Task 4:
