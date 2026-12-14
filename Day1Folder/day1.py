@@ -39,7 +39,8 @@
 # Task 5:
 word1 = "My"
 word2 = "name" 
- 
+word3 = "is"
+word4 =  
 
 
 
