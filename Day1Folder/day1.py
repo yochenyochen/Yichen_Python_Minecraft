@@ -6,7 +6,7 @@
 # print("I like Minecraft")
 ########################################################################
 # Task 1:
-print("I am learning Python")
+# print("I am learning Python")
 
 
 
