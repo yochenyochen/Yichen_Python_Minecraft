@@ -1,11 +1,11 @@
 # Write all your codes for Day 2 here.
 # COMMENT out the previous task before going on to the next task
-print("hello from day2")
+# print("hello from day2")
 
 ########################################################################
 # Task 1:
-
-
+for i in range(100)
+print("My name is Yichen")
 
 ########################################################################
 # Task 2:
