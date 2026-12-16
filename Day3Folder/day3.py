@@ -4,7 +4,7 @@
 
 ########################################################################
 # Task 1:
-variable = input(King + "" + Yichen + "" )
+variable = input(King + "" + Yichen + "" commands the pease)
 print("Join " + variable +" in sentence.")
 
 ########################################################################
