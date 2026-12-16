@@ -4,7 +4,7 @@
 
 ########################################################################
 # Task 1:
-variable = input(King + "" + Yichen + "" commands the pease)
+variable = input(King + "" + Yichen + "" commands the peasants to work harder)
 print("Join " + variable +" in sentence.")
 
 ########################################################################
