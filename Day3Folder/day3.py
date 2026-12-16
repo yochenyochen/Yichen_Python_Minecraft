@@ -13,10 +13,10 @@
 ########################################################################
 # Task 2:
 
-name = input("Enter your name: ")
-num_pens = 100
+# name = input("Enter your name: ")
+# num_pens = 100
 
-print(name + " bought " + str(num_pens) + " pens.")
+# print(name + " bought " + str(num_pens) + " pens.")
 ########################################################################
 # Task 3:
 
