@@ -51,4 +51,5 @@
 # Additional exercises:
 
 for i in range(5):
-    item = input("Enter item ")
+    item = input("Enter item: ")
+    
