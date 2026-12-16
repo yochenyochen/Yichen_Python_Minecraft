@@ -51,3 +51,4 @@
 # Additional exercises:
 
 for i in range(5):
+    item = input
