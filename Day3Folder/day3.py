@@ -5,7 +5,7 @@
 ########################################################################
 # Task 1:
 variable = input("Yichen")
-print("Join " + variable +"in sentence")
+print("Join " + variable +"in sentence.")
 
 ########################################################################
 # Task 2:
