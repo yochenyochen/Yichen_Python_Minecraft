@@ -4,9 +4,9 @@
 
 ########################################################################
 # Task 1:
-title = input("King")
-name = input("Yichen")
-command = input
+title = input("King ")
+name = input("Yichen ")
+command = input("")
 print("Join " + variable +" in sentence.")
 
 ########################################################################
