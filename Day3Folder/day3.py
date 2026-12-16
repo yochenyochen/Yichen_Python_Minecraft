@@ -24,7 +24,6 @@ num2 = input("Enter num2: ")
 total = int(num1) + int(num2)
 
 print(int(num1) + int(num2)
-)
 ########################################################################
 # Task 4:
 
