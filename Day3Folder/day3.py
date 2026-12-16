@@ -8,7 +8,7 @@ title = input("What is your title? ")
 name = input("what is your name? ")
 command = input("what is your command? ")
 
-print("title ")
+print("title + "" + name)
 
 ########################################################################
 # Task 2:
