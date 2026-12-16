@@ -19,8 +19,8 @@
 # print(name + " bought " + str(num_pens) + " pens.")
 ########################################################################
 # Task 3:
-num1 = input("num1: ")
-num2 = input("num2: ")
+num1 = input("Enter num1: ")
+num2 = input("Enter num2: ")
 print(int("num1") + int("num2"))
 
 ########################################################################
