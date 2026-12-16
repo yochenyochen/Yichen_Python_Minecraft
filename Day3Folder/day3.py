@@ -4,7 +4,7 @@
 
 ########################################################################
 # Task 1:
-variable = input("King")
+title = input("King")
 variable = input("Yichen")
 variable = input
 print("Join " + variable +" in sentence.")
