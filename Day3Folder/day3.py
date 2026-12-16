@@ -15,6 +15,7 @@
 
 name = input("Yichen")
 num_pens = 100
+str()
 print(name + "bought" + num_pens + "pens")
 ########################################################################
 # Task 3:
