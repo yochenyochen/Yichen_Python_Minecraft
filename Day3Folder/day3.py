@@ -53,4 +53,4 @@
 for i in range(5):
     item = input("Enter item: ")
     price = input("Enter price: ")
-    rint(item + ": $" + str(price))
+    print(item + ": $" + str(price))
