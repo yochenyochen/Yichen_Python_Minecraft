@@ -5,8 +5,8 @@
 ########################################################################
 # Task 1:
 title = input("King")
-variable = input("Yichen")
-variable = input
+name = input("Yichen")
+command = input
 print("Join " + variable +" in sentence.")
 
 ########################################################################
