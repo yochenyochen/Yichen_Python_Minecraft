@@ -50,7 +50,7 @@
 ########################################################################
 # Additional exercises:
 
-for i in range(5):
-    item = input("Enter item: ")
-    price = input("Enter price: ")
-    print(item + ": $" + str(price))
+# for i in range(5):
+#     item = input("Enter item: ")
+#     price = input("Enter price: ")
+#     print(item + ": $" + str(price))
