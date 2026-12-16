@@ -13,7 +13,7 @@
 ########################################################################
 # Task 2:
 
-name = input("Yichen")
+name = input("Enter your name: ")
 num_pens = 100
 
 print(name + " bought" + str(num_pens) + " pens.")
