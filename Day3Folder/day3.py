@@ -19,11 +19,11 @@
 # print(name + " bought " + str(num_pens) + " pens.")
 ########################################################################
 # Task 3:
-num1 = input("Enter num1: ")
-num2 = input("Enter num2: ")
-total = int(num1) + int(num2)
+# num1 = input("Enter num1: ")
+# num2 = input("Enter num2: ")
+# total = int(num1) + int(num2)
 
-print(num1 + " + " + num2 + " = " + str(total))
+# print(num1 + " + " + num2 + " = " + str(total))
 ########################################################################
 # Task 4:
 
