@@ -7,7 +7,7 @@
 variable = input("Yichen")
 variable = input("King")
 variable = input("work harder")
-print("Join " + variable +"in sentence.")
+print("Join " + variable +" in sentence.")
 
 ########################################################################
 # Task 2:
