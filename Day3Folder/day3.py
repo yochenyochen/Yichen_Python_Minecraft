@@ -4,7 +4,7 @@
 
 ########################################################################
 # Task 1:
-title = input("King ")
+title = input("What is your name? ")
 name = input("Yichen ")
 command = input("work harder")
 print("Join " + variable +" in sentence.")
